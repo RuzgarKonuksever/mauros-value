@@ -53,7 +53,7 @@ window.GD_DATA = {
         { no: 27, name: "Rafael Leão",            pos: "LW", born: "1999-06-10", nat: ["pt", "ao"], value: 36 },
         { no: 53, name: "Barış Alper Yılmaz",     pos: "LW", born: "2000-05-23", nat: ["tr"],       value: 40 },
         { no: 73, name: "Berat Luş",              pos: "LW", born: "2007-04-20", nat: ["tr"],       value: 1 },
-        { no: 11, name: "Yunus Akgün",            pos: "RW", born: "2000-07-07", nat: ["tr"],       value: 28 },
+        { no: 11, name: "Yunus Akgün",            pos: "RW", born: "2000-07-07", nat: ["tr"],       value: 18 },
         { no: 10, name: "Leroy Sané",             pos: "RW", born: "1996-01-11", nat: ["de", "fr"], value: 12 },
         { no: 29, name: "Armando Güner",          pos: "RW", born: "2008-01-07", nat: ["ar", "de"], value: 1 },
         { no: 45, name: "Victor Osimhen",         pos: "CF", born: "1998-12-29", nat: ["ng"],       value: 85 },
